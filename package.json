@@ -49,7 +49,7 @@
     "canonical-path": "0.0.2",
     "chokidar": "^1.1.0",
     "clang-format": "^1.0.32",
-    "cldr": "^3.5.2",
+    "cldr": "^8.0.0",
     "conventional-changelog": "^1.1.0",
     "cors": "^2.7.1",
     "dgeni": "^0.4.2",
@@ -68,13 +68,13 @@
     "jasmine": "^2.4.1",
     "jasmine-core": "^2.4.1",
     "jpm": "1.0.0",
-    "karma": "^0.13.20",
+    "karma": "^6.3.16",
     "karma-browserstack-launcher": "^0.1.9",
     "karma-chrome-launcher": "^0.2.0",
     "karma-jasmine": "^0.3.6",
     "karma-sauce-launcher": "^0.3.0",
     "karma-sourcemap-loader": "^0.3.6",
-    "madge": "0.5.0",
+    "madge": "4.0.1",
     "minimist": "^1.2.0",
     "nan": "^2.4.0",
     "node-uuid": "1.4.x",
@@ -83,7 +83,7 @@
     "react": "^0.14.0",
     "rewire": "^2.3.3",
     "rho": "^0.3.0",
-    "rollup": "^0.41.6",
+    "rollup": "^2.80.0",
     "rollup-plugin-commonjs": "^5.0.5",
     "rollup-plugin-node-resolve": "^3.0.0",
     "selenium-webdriver": "^2.53.3",
@@ -102,6 +102,6 @@
     "webpack": "^1.12.6",
     "xhr2": "^0.1.4",
     "yargs": "^3.31.0",
-    "yarn": "^0.19.1"
+    "yarn": "^1.22.13"
   }
 }
